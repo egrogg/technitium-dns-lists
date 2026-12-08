@@ -130,3 +130,6 @@ updates.printfleetcdn.com
 pf-d.ca
 updates.printanista.net
 printfleetcentral.com
+
+# Ubuntu
+ubuntu.com
