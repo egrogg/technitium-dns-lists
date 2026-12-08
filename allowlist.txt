@@ -17,6 +17,7 @@ ampltd2.medal.tv
 
 # Ubuntu
 ubuntu.com
+protonvpn.com
 
 # Malware Scanning
 avast.com
