@@ -133,3 +133,7 @@ printfleetcentral.com
 
 # Ubuntu
 ubuntu.com
+
+# Apple
+apple.com
+cstat.cdn-apple.com
