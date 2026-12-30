@@ -1,25 +1,26 @@
 # Technitium Advanced Blocking - Allow List
 # Converted from AdGuard custom rules.
 # Each domain also allows all of its subdomains, so redundant
-# subdomain entries (e.g. www.vestwell.com under vestwell.com) were merged.
+# subdomain entries (e.g. www under vestwell.com) were merged.
 # Per-client rules ($client=) are NOT in this file - see group config.
-
+ 
 # Tailscale
 tailscale.com
-
+ 
 # Google / YouTube
 www.google.com
 optimizationguide-pa.googleapis.com
+firebaseinstallations.googleapis.com
 signaler-pa.youtube.com
 googleads.g.doubleclick.net
-
+ 
 # Microsoft / Bing / OneDrive
 www.bing.com
 api.onedrive.com
 teams.events.data.microsoft.com
 mobile.events.data.microsoft.com
 array519.prod.do.dsp.mp.microsoft.com
-
+ 
 # Canva
 apps.canva-apps.com
 chunk-composing.canva.com
@@ -28,13 +29,13 @@ font-public.canva.com
 media-public.canva.com
 static.canva.com
 telemetry.canva.com
-
+ 
 # Adobe
 adobe.io
 armmf.adobe.com
 ccmdls.adobe.com
 udps.adobe.com
-
+ 
 # Intuit / QuickBooks / TSheets
 accounts.intuit.com
 deviceintel-identityra.api.intuit.com
@@ -50,7 +51,7 @@ assets.intuitcdn.net
 plugin.intuitcdn.net
 segment.intuitcdn.net
 consent.intuit.tsheets.com
-
+ 
 # Planning Center / Church tools
 email.mg.planningcenteronline.com
 planningcenterguides.com
@@ -62,7 +63,7 @@ assets3.ignitermedia.com
 analytics.ignitermedia.com
 http-inputs-renewedvision.splunkcloud.com
 blackmagic.hostedactivation.com
-
+ 
 # Email marketing / link tracking
 trackcmp.net
 diffuser-cdn.app-us1.com
@@ -73,7 +74,7 @@ l.info.ms.aa.com
 click.notifications.brightspeed.com
 image.notifications.brightspeed.com
 brspdccpr.brightspeed.com
-
+ 
 # Radio / streaming ads (BrightFM)
 brightfm.com
 cdn.adswizz.com
@@ -87,7 +88,7 @@ tag.simpli.fi
 s7.addthis.com
 dk98ddgl0znzm.cloudfront.net
 as-ms-pro-loadbala-sugvjp2xlhjz-1716713284.eu-west-1.elb.amazonaws.com
-
+ 
 # Finance / payments
 paypal.com
 penfed.org
@@ -96,14 +97,14 @@ t.venmo.com
 ct.ddc.venmo.com
 geo.ddc.venmo.com
 datadome.co
-
+ 
 # Shopping
 adimages.microcenter.com
 microcenter-cdn.bloomreach.co
 samsclub.com
 samsclubimages.com
 martinsfoods-biz.cashstar.com
-
+ 
 # Websites / web apps
 wix.com
 wixapps.net
@@ -114,26 +115,27 @@ osvhub.com
 fmsc.org
 fmscmarketplace.org
 nexus-websocket-a.intercom.io
-
+ 
 # Infrastructure / telemetry
 a.nel.cloudflare.com
 browser-intake-datadoghq.com
 http2.aenet.map.fastly.net
 us.telemetry.zoom.us
-
+o4505404164276224.ingest.us.sentry.io
+ 
 # Software activation
 activation.easeus.com
-
+ 
 # Printanista / ECI DCA
 fm.cdsxrx.com
 updates.printfleetcdn.com
 pf-d.ca
 updates.printanista.net
 printfleetcentral.com
-
+ 
 # Ubuntu
 ubuntu.com
-
+ 
 # Apple
 apple.com
 cstat.cdn-apple.com
